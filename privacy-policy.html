@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Privacy Policy for Martari Content Agent, an independent tool supporting the Matteo Martari fan community.">
-  <title>Privacy Policy | Martari Content Agent</title>
+  <meta name="description" content="Privacy Policy for Martari Content Planner, a private personal content planner and Pin editor supporting an unofficial Matteo Martari fan community.">
+  <title>Privacy Policy | Martari Content Planner</title>
   <style>
     :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.67;color:#1f2937;background:#f7f8fb}
     *{box-sizing:border-box}body{margin:0}main{max-width:820px;margin:56px auto;padding:0 20px 56px}
@@ -22,35 +22,43 @@
 <body>
 <main>
 <article>
-  <p class="top"><a href="./">Martari Content Agent</a> · operated by Zirael777</p>
+  <p class="top"><a href="./">Martari Content Planner</a> · operated by Zirael777</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: December 10, 2026</p>
-  <p class="intro">Martari Content Agent is an independently operated Python-based content management tool used by the administrator of an <strong>unofficial Matteo Martari fan community</strong>. It prepares content from the administrator's public VK community posts for publication to the administrator's Pinterest business account.</p>
-  <p class="note">This tool is not affiliated with, sponsored by, or endorsed by Matteo Martari or Pinterest.</p>
+  <p class="meta">Last updated: December 16, 2026</p>
+  <p class="intro">Martari Content Planner is a private Python-based desktop content planner and Pin editor used by the administrator of an <strong>unofficial Matteo Martari fan community</strong>. It organizes existing editorial materials and helps prepare drafts and a publication calendar for the operator's own Pinterest business account.</p>
+  <p class="note">This tool is not affiliated with, sponsored by, or endorsed by Matteo Martari or Pinterest. Live Pinterest API publishing is currently disabled pending access approval and review of the integration.</p>
 
   <h2>1. Who operates the app</h2>
-  <p>The application is operated by Zirael777, administrator of the unofficial fan community at <a href="https://vk.com/fan_martari" rel="noopener noreferrer">vk.com/fan_martari</a>. It is a private content-management workflow, not a publicly available service for other Pinterest users.</p>
+  <p>The application is operated by Zirael777, administrator of the unofficial fan community at <a href="https://vk.com/fan_martari" rel="noopener noreferrer">vk.com/fan_martari</a>. It is a private local workspace for one account owner, not a publicly available service for other Pinterest users.</p>
 
   <h2>2. Information processed</h2>
   <ul>
-    <li><strong>VK content:</strong> text, links, identifiers and images associated with publicly accessible posts in the operator's fan community.</li>
-    <li><strong>Pinterest data:</strong> account authorization tokens, board information, Pin metadata and publication results, only after the account owner authorizes access via Pinterest OAuth 2.0.</li>
-    <li><strong>Operational data:</strong> locally recorded source-post identifiers, draft details, publication status and technical error logs needed to avoid duplicate publications and troubleshoot failures.</li>
+    <li><strong>Source content:</strong> publicly accessible VK community post text, links, identifiers, dates and media; media files supplied locally by the operator.</li>
+    <li><strong>Editorial records:</strong> draft titles, descriptions, destination board preferences, prepared media, quality-check results, approval and scheduling decisions, and local publication history, including links or IDs the operator records manually.</li>
+    <li><strong>Technical records:</strong> local configuration, technical error logs and authorization credentials used to operate the application.</li>
+    <li><strong>Planned Pinterest API integration:</strong> OAuth authorization information, board information needed for selecting a destination, and responses needed to complete a user-approved Pin creation request. The API publishing feature remains disabled until appropriate access and applicable data-handling requirements are confirmed.</li>
   </ul>
 
   <h2>3. How information is used</h2>
-  <p>The application selects suitable VK posts, drafts Pin titles and descriptions, generates editorial layouts, links Pins to the corresponding VK posts, and—when enabled and authorized—publishes Pins to the operator's Pinterest account.</p>
-  <p>Post text may be sent to <a href="https://openrouter.ai/" rel="noopener noreferrer">OpenRouter</a> for AI-assisted drafting. Such text should be reviewed before publication. Uploaded images may be used locally to assemble editorial graphics.</p>
+  <p>Data is used to prepare, edit, preview and organize draft Pins, assist with editorial checks, maintain a calendar and prevent duplicate publications. The operator must personally review each draft, confirm the content and publication rights, choose its destination, and approve it before it can enter the publishing queue. Scheduling does not automatically approve new drafts.</p>
+  <p>Optional AI-assisted text drafting may send public source-post text, a publication date and drafting instructions to a configured AI service. Images and video layouts are prepared locally. AI-generated text is a draft and must be reviewed by the operator.</p>
+  <p>If Pinterest API access is approved, the integration is intended to send only operator-approved content and the information needed to create Pins in the operator's own account. The application does not scrape Pinterest or perform automated follows, comments or other engagement.</p>
 
-  <h2>4. Sharing and third-party services</h2>
-  <p>Content is transmitted to <a href="https://www.pinterest.com/" rel="noopener noreferrer">Pinterest</a> when Pins are created or published. Text may be transmitted to OpenRouter when its AI features are enabled. These providers process information under their own privacy terms. The operator does not sell personal information or use the app to serve targeted advertising.</p>
+  <h2>4. External services and sharing</h2>
+  <ul>
+    <li><a href="https://vk.com/" rel="noopener noreferrer">VK</a>: retrieving source-community content and associated media through authorized access or public media links.</li>
+    <li><a href="https://openrouter.ai/" rel="noopener noreferrer">OpenRouter</a> and <a href="https://groq.com/" rel="noopener noreferrer">GroqCloud</a>: optional AI-assisted text drafting using configured models. An optional, separately requested provider test can use <a href="https://x.ai/" rel="noopener noreferrer">xAI</a> if a key is configured; it is not part of the default drafting workflow.</li>
+    <li><a href="https://www.pinterest.com/" rel="noopener noreferrer">Pinterest</a>: planned official OAuth and API access for authorized, user-approved Pin creation. Pinterest data is not used as input to the AI drafting workflow.</li>
+  </ul>
+  <p>These providers process information under their own privacy policies and terms. Their handling and retention may differ from the operator's local storage. The operator does not sell personal information or use the tool for targeted advertising.</p>
 
-  <h2>5. Storage and security</h2>
-  <p>Authorization credentials and operational records are stored in the operator's local application environment, rather than in this website's public repository. Access is restricted to the operator. Credentials are not intentionally published on this site or in publicly accessible source files.</p>
-  <p>Information is retained as long as it is needed to operate the workflow or until the operator deletes the relevant local files and records.</p>
+  <h2>5. Local storage, retention and security</h2>
+  <p>Drafts, editorial records, downloaded or generated media, configuration and technical logs are kept on the operator's computer. Credentials are stored in local configuration or token files and are not intentionally published on this website or in its public repository. Protection of local files depends on the security of the operator's device and user account.</p>
+  <p>Local editorial records are retained while needed for content planning and duplicate prevention, or until the operator deletes them. Board information obtained from Pinterest is intended to be requested when needed, rather than maintained as a separate local board database. Before live API publishing is enabled, the operator will confirm that retained API-derived data and deletion practices comply with Pinterest's applicable developer requirements. The tool is not required to retain Pinterest content for its own editorial archive.</p>
 
   <h2>6. Access, revocation and deletion</h2>
-  <p>The Pinterest account owner can revoke the application's permissions through Pinterest account settings. The operator can stop processing and delete locally stored tokens, downloaded content, drafts and publishing records. Pins already published on Pinterest must be managed or deleted through Pinterest itself.</p>
+  <p>The operator can stop importing content or using an AI provider, remove local credentials, and delete local media, drafts and editorial records. If Pinterest OAuth access is granted, the account owner can revoke the application's permissions through Pinterest account settings. Pins already published on Pinterest must be managed or deleted through Pinterest itself.</p>
+  <p>For information held by external services, their own deletion and privacy procedures apply. Requests about the operator's local records may be sent using the contact link below.</p>
 
   <h2>7. Website visitors</h2>
   <p>This page is a static information page hosted by GitHub Pages. It does not contain advertising tags, analytics scripts, user accounts or data-entry forms. GitHub may process technical access information in accordance with its own policies.</p>
@@ -58,7 +66,7 @@
   <h2>8. Contact and changes</h2>
   <p>For questions about this policy or the application, contact the operator through the <a href="https://vk.com/fan_martari" rel="noopener noreferrer">fan community's VK page</a>. This policy may be updated when the application's functionality or data-handling practices change; the update date above will be revised accordingly.</p>
 </article>
-<footer>Martari Content Agent · Independent fan-community tool</footer>
+<footer>Martari Content Planner · Independent personal content planner</footer>
 </main>
 </body>
 </html>
